@@ -1,0 +1,1 @@
+Criação do protocolo para conectar o REDIS em um SOCKET e realizar inserções, deleções e consultas em uma estrutura de dados de cache.
